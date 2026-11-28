@@ -44,7 +44,7 @@ modules:
         # mpv播放器
         - mpv
         # abraunegg/onedrive 开源的Linux OneDrive cli客户端
-        - onedrive
+        # - onedrive  # 改用brew安装
         # 为指纹驱动提供依赖.
         - opencv-features2d
     remove:
